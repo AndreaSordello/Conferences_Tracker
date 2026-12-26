@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { validate } from '../scripts/validate-data.mjs';
 import { zonedInstant, pageText } from '../scripts/lib.mjs';
 import { changes } from '../scripts/diff.mjs';
+import { parseCopilotOutput } from '../scripts/copilot-output.mjs';
 const conferences={conferences:[{id:'x',name:'X',area:'Networking',officialUrls:['https://example.test']} ]};
 const good={conferenceId:'x',edition:'X 2030',track:'Main',round:'Round 1',deadlineType:'full-paper',deadline:'2030-06-01T23:59',timeZone:'UTC',officialSourceUrl:'https://example.test/cfp',sourceExcerpt:'Paper deadline: 1 June 2030, 23:59 UTC.',checkedAt:'2030-01-02',verificationStatus:'verified'};
 test('accepts a fully evidenced verified record',()=>assert.deepEqual(validate({records:[good]},conferences),[]));
@@ -10,3 +11,5 @@ test('rejects unknown conference, invalid zone, and unevidenced verification',()
 test('rejects DST gaps and ambiguous local wall times',()=>{assert.equal(zonedInstant('2026-03-08T02:30','America/New_York'),null);assert.equal(zonedInstant('2026-11-01T01:30','America/New_York'),null);assert.equal(zonedInstant('2026-06-01T12:00','America/New_York').toISOString(),'2026-06-01T16:00:00.000Z');});
 test('change detection identifies extension without inventing a record',()=>{const later={...good,deadline:'2030-06-08T23:59',sourceExcerpt:'Extended to 8 June 2030, 23:59 UTC.'};const out=changes({records:[good]},{records:[later]});assert.equal(out[0].kind,'changed');assert.equal(out[0].before.deadline,'2030-06-01T23:59');assert.equal(out[0].after.deadline,'2030-06-08T23:59');});
 test('parses visible CFP text while excluding scripts and styles',()=>{const html='<style>.x{display:none}</style><h1>CFP</h1><p>Deadline: June 1.</p><script>ignore deadline: yesterday</script>';assert.equal(pageText(html),'CFP Deadline: June 1.');});
+test('extracts the final answer from Copilot JSONL events',()=>{const output=[JSON.stringify({type:'assistant.message',data:{content:'Searching the web.'}}),JSON.stringify({type:'tool.execution_complete',data:{}}),JSON.stringify({type:'assistant.message',data:{content:'```json\n{"candidates":[{"timeZone":"-12:00"}]}\n```'}})].join('\n');assert.deepEqual(parseCopilotOutput(output),[{timeZone:'-12:00'}]);});
+test('explains when Copilot responds with prose instead of JSON',()=>{const output=JSON.stringify({type:'assistant.message',data:{content:'Web search is unavailable.'}});assert.throws(()=>parseCopilotOutput(output),/Web search is unavailable/);});
