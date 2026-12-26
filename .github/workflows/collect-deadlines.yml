@@ -23,7 +23,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm test
-      - name: Fetch configured official sources
+      - name: Prepare source discovery
         run: npm run collect
       - name: Install Copilot CLI
         run: npm install --global @github/copilot

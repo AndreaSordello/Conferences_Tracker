@@ -20,7 +20,7 @@ if (valid.length) lines.push('', '## Candidates requiring human verification', .
     : before ? '\n  - Same date/time as current record; re-verification only.' : '\n  - Potential new deadline.';
   return `- **${r.conferenceId} / ${r.edition} / ${r.track} / ${r.round} / ${r.deadlineType}**: ${r.deadline} ${r.timeZone}${change}\n  - Source: ${r.officialSourceUrl}\n  - Evidence: ${r.sourceExcerpt}`;
 }));
-if (!valid.length && !errors.length && !unavailable.length) lines.push('No explicit deadline candidates found.');
+if (!valid.length && !errors.length && !unavailable.length && !extractionErrors.length) lines.push('No explicit deadline candidates found.');
 lines.push('', '## Reviewer action', 'Confirm each value against the linked official source, then add only confirmed records to `data/deadlines.json` with `verificationStatus: "verified"` and run `npm test`.');
 await writeFile('data/proposed-deadline-changes.md', `${lines.join('\n')}\n`);
 console.log('Wrote data/proposed-deadline-changes.md');

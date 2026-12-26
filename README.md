@@ -12,11 +12,11 @@ npm run check:data
 npm run build
 ```
 
-Open `dist/index.html` through a local static server (for example `npx serve dist`) to use the site. `npm run collect` fetches the configured official pages into ignored `.cache/` files; it never changes verified data.
+Open `dist/index.html` through a local static server (for example `npx serve dist`) to use the site. `npm run collect` prepares the local collection cache; source discovery runs in the Copilot extraction step and never changes verified data.
 
 ## Data and adding conferences
 
-Edit `data/conferences.json` to add or change a conference. Keep `id` stable and list only official conference/CFP URLs in `officialUrls`. Add a verified record to `data/deadlines.json` only after checking the source. Its required fields are:
+Edit `data/conferences.json` to add or change a conference. Keep `id` stable and provide its full name and area. The agent discovers CFP URLs; verified deadline records retain their official source links. Add a verified record to `data/deadlines.json` only after checking the source. Its required fields are:
 
 ```json
 {
@@ -38,7 +38,7 @@ This is a **schema example, not a real deadline**. Use an IANA zone such as `Ame
 
 ## Automated collection and review
 
-`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually from the Actions tab. It fetches only URLs in `data/conferences.json`. A normal parser alone cannot reliably interpret varied CFP prose, so the workflow optionally uses an AI extraction fallback. It produces `data/proposed-deadline-changes.md`, opens or updates a PR, and **never modifies `data/deadlines.json`**. A failed page fetch or unclear candidate leaves existing verified records intact. The report calls out potential changed dates/extensions alongside the old value.
+`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually from the Actions tab. Copilot searches for and reads official CFP pages for the conference names in `data/conferences.json`, then proposes records with source links. Web search availability depends on the Copilot CLI and account; failures are reported. The workflow produces `data/proposed-deadline-changes.md`, opens or updates a PR, and **never modifies `data/deadlines.json`**. An unavailable source or unclear candidate leaves existing verified records intact. The report calls out potential changed dates/extensions alongside the old value. Agent-provided URLs and excerpts are unverified until a reviewer checks them.
 
 Reviewers should:
 
