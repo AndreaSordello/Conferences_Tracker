@@ -1,6 +1,6 @@
 # Conference Deadline Tracker
 
-A static GitHub Pages site for major computer networking and security conference submission deadlines: IMC, CoNEXT, SIGCOMM, NSDI, USENIX Security, NDSS, IEEE S&P, and ACM CCS. Deadline records require an official source and human verification.
+A static GitHub Pages site for major computer networking and security conference submission deadlines: IMC, CoNEXT, SIGCOMM, NSDI, USENIX Security, NDSS, IEEE S&P, and ACM CCS. Automated records are published without human review and clearly marked unverified.
 
 ## Local use
 
@@ -38,18 +38,18 @@ This is a **schema example, not a real deadline**. Use an IANA zone such as `Ame
 
 ## Automated collection and review
 
-`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually from the Actions tab. Copilot searches for and reads official CFP pages for the conference names in `data/conferences.json`, then proposes records with source links. Web search availability depends on the Copilot CLI and account; failures are reported. The workflow produces `data/proposed-deadline-changes.md`, opens or updates a PR, and **never modifies `data/deadlines.json`**. An unavailable source or unclear candidate leaves existing verified records intact. The report calls out potential changed dates/extensions alongside the old value. Agent-provided URLs and excerpts are unverified until a reviewer checks them.
+`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually on `main` from the Actions tab. Copilot searches for CFP pages and extracts deadline candidates. Valid-looking future abstract and full-paper records with an excerpt are committed directly to `data/automated-deadlines.json`, and the Pages workflow deploys them automatically. They are labeled unverified. Validation checks structure, dates and time zones; it cannot establish that the agent's source or interpretation is correct. Missing, invalid or conflicting candidates do not erase existing records, and `data/deadlines.json` remains separate. GitHub Actions must have contents write access and branch protection must allow the bot to push to `main`. The deploy workflow listens for collection completion because pushes made using `GITHUB_TOKEN` don't trigger normal push workflows. Check Actions logs for failures.
 
-Reviewers should:
+To manually verify a deadline:
 
 1. Follow every source link and confirm edition, track, round, type, local date/time, and zone.
 2. Reject any ambiguous item; do not fill gaps from memory or another site.
-3. Manually add/update the verified record and source excerpt in a separate commit or the reviewed PR.
+3. Manually add/update the verified record and source excerpt in `data/deadlines.json`.
 4. Run `npm test && npm run build` before merging.
 
 Extraction uses GitHub Copilot CLI, including the Copilot Free allowance, not an OpenAI API key. For a personal repository, create a fine-grained GitHub personal access token with the account permission **Copilot Requests: read** and store it as the Actions secret `COPILOT_GITHUB_TOKEN`. Do not paste the token into the repository. Copilot usage consumes the token owner's allowance, including when another authorized user runs the workflow. Copilot Free has a limited monthly allowance and automatic model selection; check your GitHub billing settings and usage. If authentication fails or the allowance is exhausted, the report records the failure and verified deadlines remain unchanged. No token means extraction is skipped and reported. See [GitHub's Copilot CLI authentication guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli).
 
-I investigated GitHub Agentic Workflows (`gh aw`). It compiles Markdown workflow definitions into Actions YAML with agent guardrails. This project uses ordinary Actions and Copilot CLI for extraction, with a separate validation and human review step. See [GitHub Agentic Workflows overview](https://github.github.com/gh-aw/about/).
+I investigated GitHub Agentic Workflows (`gh aw`). It compiles Markdown workflow definitions into Actions YAML with agent guardrails. This project uses ordinary Actions and Copilot CLI for extraction and automatic publication. See [GitHub Agentic Workflows overview](https://github.github.com/gh-aw/about/).
 
 ## Enable GitHub Pages and Actions
 

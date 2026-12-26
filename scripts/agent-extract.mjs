@@ -14,3 +14,5 @@ else for (const item of conferences) {
   catch (error) { errors.push(`${item.id}: ${error.message}`); }
 }
 await writeFile('.cache/agent-candidates.json', JSON.stringify({ candidates, errors }, null, 2));
+console.log(`Copilot returned ${candidates.length} candidates; ${errors.length} extraction issues.`);
+for (const error of errors) console.warn(error);

@@ -4,6 +4,7 @@ import { validate } from '../scripts/validate-data.mjs';
 import { zonedInstant, pageText } from '../scripts/lib.mjs';
 import { changes } from '../scripts/diff.mjs';
 import { parseCopilotOutput } from '../scripts/copilot-output.mjs';
+import { mergeAutomated } from '../scripts/auto-merge.mjs';
 const conferences={conferences:[{id:'x',name:'X',area:'Networking',officialUrls:['https://example.test']} ]};
 const good={conferenceId:'x',edition:'X 2030',track:'Main',round:'Round 1',deadlineType:'full-paper',deadline:'2030-06-01T23:59',timeZone:'UTC',officialSourceUrl:'https://example.test/cfp',sourceExcerpt:'Paper deadline: 1 June 2030, 23:59 UTC.',checkedAt:'2030-01-02',verificationStatus:'verified'};
 test('accepts a fully evidenced verified record',()=>assert.deepEqual(validate({records:[good]},conferences),[]));
@@ -13,3 +14,5 @@ test('change detection identifies extension without inventing a record',()=>{con
 test('parses visible CFP text while excluding scripts and styles',()=>{const html='<style>.x{display:none}</style><h1>CFP</h1><p>Deadline: June 1.</p><script>ignore deadline: yesterday</script>';assert.equal(pageText(html),'CFP Deadline: June 1.');});
 test('extracts the final answer from Copilot JSONL events',()=>{const output=[JSON.stringify({type:'assistant.message',data:{content:'Searching the web.'}}),JSON.stringify({type:'tool.execution_complete',data:{}}),JSON.stringify({type:'assistant.message',data:{content:'```json\n{"candidates":[{"timeZone":"-12:00"}]}\n```'}})].join('\n');assert.deepEqual(parseCopilotOutput(output),[{timeZone:'-12:00'}]);});
 test('explains when Copilot responds with prose instead of JSON',()=>{const output=JSON.stringify({type:'assistant.message',data:{content:'Web search is unavailable.'}});assert.throws(()=>parseCopilotOutput(output),/Web search is unavailable/);});
+test('automatic collection retains old data and skips conflicting or incomplete candidates',()=>{const old={...good,verificationStatus:'proposed'}; const other={...old,deadline:'2030-07-01T23:59'}; const now=new Date('2029-01-01T00:00:00Z');assert.deepEqual(mergeAutomated({records:[old]},[{...old,deadline:'2030-06-08T23:59'},other,{...old,track:'bad',sourceExcerpt:''}],conferences,now),{records:[old]});});
+test('rejects invalid calendar dates',()=>{assert.equal(zonedInstant('2030-02-30T12:00','UTC'),null);});
