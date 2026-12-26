@@ -3,11 +3,12 @@ import { readJson } from './lib.mjs';
 import { validate } from './validate-data.mjs';
 import { recordKey } from './lib.mjs';
 const [current, conferences, fetched] = await Promise.all([readJson('data/deadlines.json'), readJson('data/conferences.json'), readJson('.cache/fetch-report.json')]);
-let candidates = [];
-try { candidates = JSON.parse(await readFile('.cache/agent-candidates.json', 'utf8')).candidates || []; } catch {}
+let candidates = [], extractionErrors = [];
+try { const extraction = JSON.parse(await readFile('.cache/agent-candidates.json', 'utf8')); candidates = extraction.candidates || []; extractionErrors = extraction.errors || []; } catch { extractionErrors.push('Copilot extraction output was unavailable.'); }
 const errors = validate({ records: candidates }, conferences);
 const unavailable = fetched.filter(x => x.status === 'unavailable');
 const lines = ['# Proposed deadline changes', '', 'This is a review artifact. No AI-extracted deadline has been added to `data/deadlines.json`.', ''];
+if (extractionErrors.length) lines.push('## Extraction issues', ...extractionErrors.map(x => `- ${x}`), '');
 if (unavailable.length) lines.push('## Unavailable sources', ...unavailable.map(x => `- ${x.conferenceId}: ${x.url} (${x.error})`), '', 'Existing verified records were preserved.');
 if (errors.length) lines.push('', '## Rejected candidates', ...errors.map(x => `- ${x}`));
 const valid = candidates.filter((_, i) => !errors.some(e => e.startsWith(`records[${i}]`)));

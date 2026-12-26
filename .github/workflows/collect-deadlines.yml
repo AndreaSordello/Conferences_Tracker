@@ -25,10 +25,11 @@ jobs:
       - run: npm test
       - name: Fetch configured official sources
         run: npm run collect
-      - name: Ask AI only for explicit, reviewable candidates
+      - name: Install Copilot CLI
+        run: npm install --global @github/copilot
+      - name: Ask Copilot for explicit, reviewable candidates
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
         run: node scripts/agent-extract.mjs
       - name: Validate candidates and produce review report
         run: node scripts/review-report.mjs
