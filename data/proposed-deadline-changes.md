@@ -2,39 +2,184 @@
 
 This is a review artifact. No AI-extracted deadline has been added to `data/deadlines.json`.
 
-## Extraction issues
-- https://conferences.sigcomm.org/sigcomm/: Copilot returned invalid JSON.
-
-## Unavailable sources
-- nsdi: https://www.usenix.org/conference/nsdi (HTTP 404)
-- usenix-security: https://www.usenix.org/conference/usenixsecurity (HTTP 404)
-
-Existing verified records were preserved.
 
 ## Rejected candidates
-- records[0].timeZone is not IANA/UTC/offset
-- records[1].track is required
-- records[1].timeZone is not IANA/UTC/offset
-- records[2].track is required
-- records[2].timeZone is not IANA/UTC/offset
-- records[3].track is required
-- records[3].timeZone is not IANA/UTC/offset
-- records[4].track is required
-- records[4].timeZone is not IANA/UTC/offset
-- records[5].track is required
-- records[5].timeZone is required
-- records[5].timeZone is not IANA/UTC/offset
-- records[6].track is required
-- records[6].timeZone is required
-- records[6].timeZone is not IANA/UTC/offset
-- records[7].track is required
-- records[7].timeZone is required
-- records[7].timeZone is not IANA/UTC/offset
-- records[7] duplicates an edition/track/round/type
-- records[8].track is required
-- records[8].timeZone is required
-- records[8].timeZone is not IANA/UTC/offset
 - records[8] duplicates an edition/track/round/type
+- records[9] duplicates an edition/track/round/type
+- records[10] duplicates an edition/track/round/type
+- records[15] duplicates an edition/track/round/type
+- records[16] duplicates an edition/track/round/type
+- records[17] duplicates an edition/track/round/type
+- records[26] duplicates an edition/track/round/type
+- records[27] duplicates an edition/track/round/type
+- records[28] duplicates an edition/track/round/type
+- records[32] duplicates an edition/track/round/type
+- records[33] duplicates an edition/track/round/type
+- records[34] duplicates an edition/track/round/type
+- records[38] duplicates an edition/track/round/type
+- records[40] duplicates an edition/track/round/type
+- records[41] duplicates an edition/track/round/type
+- records[42] duplicates an edition/track/round/type
+- records[43] duplicates an edition/track/round/type
+- records[47] duplicates an edition/track/round/type
+- records[49] duplicates an edition/track/round/type
+- records[50] duplicates an edition/track/round/type
+- records[51] duplicates an edition/track/round/type
+- records[52] duplicates an edition/track/round/type
+- records[56] duplicates an edition/track/round/type
+- records[57] duplicates an edition/track/round/type
+- records[61] duplicates an edition/track/round/type
+- records[62] duplicates an edition/track/round/type
+
+## Candidates requiring human verification
+- **imc / 2026 / main / Cycle 1 / abstract**: 2025-11-13T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/imc/2026/submission-instructions/
+  - Evidence: register by Thursday November 13, 2025 at 11:59PM AoE (UTC-12)
+- **imc / 2026 / main / Cycle 1 / full-paper**: 2025-11-20T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/imc/2026/submission-instructions/
+  - Evidence: submit by Thursday November 20, 2025 at 11:59PM AoE (UTC-12)
+- **imc / 2026 / main / Cycle 2 / abstract**: 2026-04-22T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/imc/2026/submission-instructions/
+  - Evidence: register by Wednesday April 22, 2026 at 11:59PM AoE (UTC-12)
+- **imc / 2026 / main / Cycle 2 / full-paper**: 2026-04-29T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/imc/2026/submission-instructions/
+  - Evidence: submit by Wednesday April 29, 2026 at 11:59PM AoE (UTC-12)
+- **conext / 2027 / main / December / abstract**: 2026-11-27T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Paper Registration: November 27, 2026
+- **conext / 2027 / main / December / full-paper**: 2026-12-04T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Paper Submission: December 4, 2026
+- **conext / 2027 / main / December / notification**: 2027-03-31T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Notification of Acceptance: March 31, 2027
+- **conext / 2027 / main / December / other**: 2027-04-30T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Camera Ready for accepted papers: April 30, 2027
+- **conext / 2027 / main / June / abstract**: 2027-05-28T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Paper Registration: May 28, 2027
+- **conext / 2027 / main / June / full-paper**: 2027-06-04T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Paper Submission: June 4, 2027
+- **conext / 2027 / main / June / notification**: 2027-09-10T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Notification of Acceptance: September 10, 2027
+- **conext / 2027 / main / June / other**: 2027-10-11T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/co-next/2027/partials/cfp.html
+  - Evidence: Camera Ready for accepted papers: October 11, 2027
+- **sigcomm / 2027 / research and experience / 1 / full-paper**: 2027-02-02T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://conferences.sigcomm.org/sigcomm/2027/submission/
+  - Evidence: You must submit your paper by February 2, 2027 AoE.
+- **nsdi / 27 / all / spring / abstract**: 2026-04-16T23:59 America/New_York
+  - Potential new deadline.
+  - Source: https://www.usenix.org/conference/nsdi27/call-for-papers
+  - Evidence: Paper titles and abstracts due: Thursday, April 16, 2026, 11:59 pm US EDT
+- **nsdi / 27 / all / spring / full-paper**: 2026-04-23T23:59 America/New_York
+  - Potential new deadline.
+  - Source: https://www.usenix.org/conference/nsdi27/call-for-papers
+  - Evidence: Full paper submissions due: Thursday, April 23, 2026, 11:59 pm US EDT
+- **nsdi / 27 / all / fall / abstract**: 2026-09-10T23:59 America/New_York
+  - Potential new deadline.
+  - Source: https://www.usenix.org/conference/nsdi27/call-for-papers
+  - Evidence: Paper titles and abstracts due: Thursday, September 10, 2026, 11:59 pm US EDT
+- **nsdi / 27 / all / fall / full-paper**: 2026-09-17T23:59 America/New_York
+  - Potential new deadline.
+  - Source: https://www.usenix.org/conference/nsdi27/call-for-papers
+  - Evidence: Full paper submissions due: Thursday, September 17, 2026, 11:59 pm US EDT
+- **ndss / 2027 / main / summer / full-paper**: 2026-05-06T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Wed, 6 May 2026: Paper submission deadline
+- **ndss / 2027 / main / summer / notification**: 2026-06-18T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Thu, 18 June 2026: Early reject/Round 2 notification and Round 1 reviews
+- **ndss / 2027 / main / summer / other**: 2026-08-19T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Wed, 19 August 2026: Minor Revision Papers to be approved by the shepherd
+- **ndss / 2027 / main / fall / full-paper**: 2026-08-19T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Wed, 19 August 2026: Paper submission deadline
+- **ndss / 2027 / main / fall / other**: 2026-11-18T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Wed, 18 November 2026: Round 2 review deadline
+- **ndss / 2027 / main / fall / notification**: 2026-12-02T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - Evidence: Wed, 2 December: Final author notification
+- **ieee-sp / 2027 / Main conference / First deadline / abstract**: 2026-06-04T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Abstract registration deadline: June 4, 2026
+- **ieee-sp / 2027 / Main conference / First deadline / full-paper**: 2026-06-11T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Paper submission deadline: June 11, 2026
+- **ieee-sp / 2027 / Main conference / First deadline / notification**: 2026-07-27T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Early-reject notification: July 27, 2026
+- **ieee-sp / 2027 / Main conference / First deadline / other**: 2026-08-27T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Rebuttal text due: August 27, 2026
+- **ieee-sp / 2027 / Main conference / Second deadline / abstract**: 2026-11-10T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Abstract registration deadline: November 10, 2026
+- **ieee-sp / 2027 / Main conference / Second deadline / full-paper**: 2026-11-17T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Paper submission deadline: November 17, 2026
+- **ieee-sp / 2027 / Main conference / Second deadline / notification**: 2027-01-18T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Early-reject notification: January 18, 2027
+- **ieee-sp / 2027 / Main conference / Second deadline / other**: 2027-02-16T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://sp2027.ieee-security.org/cfpapers.html
+  - Evidence: Rebuttal text due: February 16, 2027
+- **acm-ccs / 2027 / All tracks / First Review Cycle / abstract**: 2027-01-11T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Abstract submission deadline | Jan 11, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
+- **acm-ccs / 2027 / All tracks / First Review Cycle / full-paper**: 2027-01-15T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Full paper submission deadline | Jan 15, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
+- **acm-ccs / 2027 / All tracks / First Review Cycle / other**: 2027-01-18T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Online artifact deadline | Jan 18, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
+- **acm-ccs / 2027 / All tracks / Second Review Cycle / abstract**: 2027-04-12T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Abstract submission deadline | Apr 12, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
+- **acm-ccs / 2027 / All tracks / Second Review Cycle / full-paper**: 2027-04-19T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Full paper submission deadline | Apr 19, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
+- **acm-ccs / 2027 / All tracks / Second Review Cycle / other**: 2027-04-22T23:59 -12:00
+  - Potential new deadline.
+  - Source: https://www.sigsac.org/ccs/CCS2027/cfp.html
+  - Evidence: Online artifact deadline | Apr 22, 2027; All submission deadlines are at 11:59 PM AoE (UTC-12).
 
 ## Reviewer action
 Confirm each value against the linked official source, then add only confirmed records to `data/deadlines.json` with `verificationStatus: "verified"` and run `npm test`.
