@@ -20,7 +20,7 @@ export function zonedInstant(local, zone) {
   const p = localParts(local); if (!p || !zoneIsValid(zone)) return null;
   if (zone === 'UTC') return new Date(`${local}Z`);
   if (/^[+-]/.test(zone)) return new Date(`${local}${zone}`);
-  const [y, mo, d] = p.date.split('-').map(Number), [h, mi] = p.time.split('-').map(Number), s = Number(p.second);
+  const [y, mo, d] = p.date.split('-').map(Number), [h, mi] = p.time.split(':').map(Number), s = Number(p.second);
   const desired = Date.UTC(y, mo - 1, d, h, mi, s);
   const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
   const candidates = [];
