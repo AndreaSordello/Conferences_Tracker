@@ -1,0 +1,12 @@
+{
+  "conferences": [
+    { "id": "imc", "name": "ACM Internet Measurement Conference (IMC)", "area": "Networking", "officialUrls": ["https://conferences.sigcomm.org/imc/2027/cfp/", "https://conferences.sigcomm.org/imc/2027/submission-instructions/"] },
+    { "id": "conext", "name": "ACM CoNEXT", "area": "Networking", "officialUrls": ["https://conferences.sigcomm.org/co-next/"] },
+    { "id": "sigcomm", "name": "ACM SIGCOMM", "area": "Networking", "officialUrls": ["https://conferences.sigcomm.org/sigcomm/"] },
+    { "id": "nsdi", "name": "USENIX NSDI", "area": "Networking", "officialUrls": ["https://www.usenix.org/conference/nsdi"] },
+    { "id": "usenix-security", "name": "USENIX Security Symposium", "area": "Security", "officialUrls": ["https://www.usenix.org/conference/usenixsecurity"] },
+    { "id": "ndss", "name": "Network and Distributed System Security Symposium (NDSS)", "area": "Security", "officialUrls": ["https://www.ndss-symposium.org/"] },
+    { "id": "ieee-sp", "name": "IEEE Symposium on Security and Privacy", "area": "Security", "officialUrls": ["https://www.ieee-security.org/TC/SP-Index.html"] },
+    { "id": "acm-ccs", "name": "ACM Conference on Computer and Communications Security (CCS)", "area": "Security", "officialUrls": ["https://www.sigsac.org/ccs.html"] }
+  ]
+}

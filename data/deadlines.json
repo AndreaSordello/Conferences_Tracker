@@ -1,0 +1,32 @@
+{
+  "$schema": "./deadline.schema.json",
+  "records": [
+    {
+      "conferenceId": "imc",
+      "edition": "IMC 2027",
+      "track": "Main track",
+      "round": "Cycle 2",
+      "deadlineType": "full-paper",
+      "deadline": "2027-04-07T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+      "sourceExcerpt": "Cycle 2 submission system (register by Wednesday March 31, 2027 at 11:59PM AoE (UTC-12) and submit by Wednesday April 7, 2027 at 11:59PM AoE (UTC-12)).",
+      "checkedAt": "2026-12-26",
+      "verificationStatus": "verified"
+    },
+    {
+      "conferenceId": "imc",
+      "edition": "IMC 2027",
+      "track": "Replicability Track",
+      "round": "Cycle 2",
+      "deadlineType": "proposal",
+      "deadline": "2027-01-13T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+      "sourceExcerpt": "Replicability Track Expression of Interest submission system (deadline Wednesday January 13, 2027 at 11:59PM AoE (UTC-12)).",
+      "checkedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "notes": "Expression of interest; not the paper submission deadline."
+    }
+  ]
+}

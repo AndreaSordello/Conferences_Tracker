@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conference deadline record",
+  "type": "object",
+  "required": ["conferenceId", "edition", "track", "round", "deadlineType", "deadline", "timeZone", "officialSourceUrl", "checkedAt", "verificationStatus"],
+  "properties": {
+    "conferenceId": { "type": "string" },
+    "edition": { "type": "string", "description": "E.g. SIGCOMM 2027; never infer it." },
+    "track": { "type": "string" },
+    "round": { "type": "string" },
+    "deadlineType": { "enum": ["abstract", "full-paper", "proposal", "notification", "other"] },
+    "deadline": { "type": "string", "format": "date-time", "description": "ISO 8601 local date-time, without an offset." },
+    "timeZone": { "type": "string", "description": "IANA zone or explicitly published UTC offset." },
+    "officialSourceUrl": { "type": "string", "format": "uri" },
+    "sourceExcerpt": { "type": "string" },
+    "checkedAt": { "type": "string", "format": "date" },
+    "verificationStatus": { "enum": ["verified", "proposed", "ambiguous", "unavailable"] },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

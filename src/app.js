@@ -1,0 +1,12 @@
+const $ = s => document.querySelector(s);
+const typeLabel = {abstract:'Abstract', 'full-paper':'Full paper',proposal:'Proposal',notification:'Notification',other:'Other'};
+let conferences, records;
+function instant(r) {
+  if (r.timeZone === 'UTC') return new Date(`${r.deadline}Z`);
+  if (/^[+-]/.test(r.timeZone)) return new Date(`${r.deadline}${r.timeZone}`);
+  // Browser Intl has no local-zone-to-instant parser; data build supplies instant.
+  return new Date(r.instant);
+}
+function countdown(d) { const seconds=Math.round((d-Date.now())/1000); if(seconds<0)return 'Passed'; const days=Math.floor(seconds/86400),hours=Math.floor(seconds%86400/3600); return days?`${days}d ${hours}h left`:`${Math.max(0,Math.floor(seconds/60))}m left`; }
+function render() { const q=$('#search').value.toLowerCase(), area=$('#area').value, conf=$('#conference').value, type=$('#type').value; const selected=records.filter(r=>{const c=conferences.get(r.conferenceId);return r.verificationStatus==='verified'&&(!q||`${c.name} ${r.edition} ${r.track} ${r.round}`.toLowerCase().includes(q))&&(!area||c.area===area)&&(!conf||r.conferenceId===conf)&&(!type||r.deadlineType===type)}).sort((a,b)=>instant(a)-instant(b)); const root=$('#deadlines');root.textContent='';$('#summary').textContent=`${selected.length} verified deadline${selected.length===1?'':'s'} shown`; for(const r of selected){const c=conferences.get(r.conferenceId), d=instant(r), node=$('#card').content.cloneNode(true);node.querySelector('h2').textContent=`${c.name} · ${r.edition}`;node.querySelector('.countdown').textContent=countdown(d);node.querySelector('.meta').textContent=`${r.track} · ${r.round} · ${typeLabel[r.deadlineType]}`;node.querySelector('.local').textContent=`Your time: ${new Intl.DateTimeFormat(undefined,{dateStyle:'full',timeStyle:'short'}).format(d)}`;node.querySelector('.original').textContent=`Published: ${r.deadline.replace('T',' ')} (${r.timeZone})`;const a=node.querySelector('a');a.href=r.officialSourceUrl;node.querySelector('.checked').textContent=`Checked ${r.checkedAt}`;root.append(node)} if(!selected.length)root.textContent='No verified deadlines match these filters.'; }
+const payload=await fetch('deadlines.json').then(r=>r.json());conferences=new Map(payload.conferences.map(c=>[c.id,c]));records=payload.records;for(const c of payload.conferences)$('#conference').add(new Option(c.name,c.id));document.querySelectorAll('.controls input,.controls select').forEach(x=>x.addEventListener('input',render));render();setInterval(render,60000);

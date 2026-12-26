@@ -1,0 +1,46 @@
+name: Collect deadline proposals
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: deadline-collection
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm test
+      - name: Fetch configured official sources
+        run: npm run collect
+      - name: Ask AI only for explicit, reviewable candidates
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: node scripts/agent-extract.mjs
+      - name: Validate candidates and produce review report
+        run: node scripts/review-report.mjs
+      - name: Open or update review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/deadline-proposals
+          delete-branch: true
+          title: 'Review proposed conference deadline changes'
+          commit-message: 'chore: update deadline proposal report'
+          body: |
+            This PR contains a review report only. It does not modify verified deadlines.
+            Check each candidate against its official source before manually updating data/deadlines.json.
+          labels: deadlines, needs-human-verification
+          add-paths: data/proposed-deadline-changes.md

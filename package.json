@@ -1,0 +1,13 @@
+{
+  "name": "conference-deadlines",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check:data": "node scripts/validate-data.mjs data/deadlines.json",
+    "collect": "node scripts/collect.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
