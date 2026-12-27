@@ -5,4 +5,4 @@ const [old, extracted, conferences] = await Promise.all([readJson('data/automate
 if (!Array.isArray(extracted.candidates)) throw new Error('Invalid candidate list');
 const merged = mergeAutomated(old, extracted.candidates, conferences);
 await writeFile('data/automated-deadlines.json', `${JSON.stringify(merged, null, 2)}\n`);
-console.log(`Saved ${merged.records.length} unverified automatic records. Extraction issues: ${extracted.errors?.length || 0}.`);
+console.log(`Saved ${merged.records.length} automatic records. Extraction issues: ${extracted.errors?.length || 0}.`);

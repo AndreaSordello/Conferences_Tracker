@@ -1,6 +1,6 @@
 # Conference Deadline Tracker
 
-A static GitHub Pages site for major computer networking and security conference submission deadlines: IMC, CoNEXT, SIGCOMM, NSDI, USENIX Security, NDSS, IEEE S&P, and ACM CCS. Automated records are published without human review and clearly marked unverified.
+A static GitHub Pages site for major computer networking and security conference submission deadlines: IMC, CoNEXT, SIGCOMM, NSDI, USENIX Security, NDSS, IEEE S&P, and ACM CCS. Automated records are published automatically.
 
 ## Local use
 
@@ -13,6 +13,8 @@ npm run build
 ```
 
 Open `dist/index.html` through a local static server (for example `npx serve dist`) to use the site. `npm run collect` prepares the local collection cache; source discovery runs in the Copilot extraction step and never changes verified data.
+
+To test extraction for one conference, prepare the cache with `npm run collect` and run `node scripts/agent-extract.mjs imc` with `COPILOT_GITHUB_TOKEN` set. Replace `imc` with another ID from `data/conferences.json`. Omitting the ID checks every conference. The command replaces `.cache/agent-candidates.json` with the results of that run.
 
 ## Data and adding conferences
 
@@ -36,16 +38,11 @@ Edit `data/conferences.json` to add or change a conference. Keep `id` stable and
 
 This is a **schema example, not a real deadline**. Use an IANA zone such as `America/New_York` only when the page unambiguously establishes it; otherwise use the exact published UTC offset. The validator rejects ambiguous/nonexistent DST wall times, unknown conferences, duplicate edition/track/round/type records, and verified records with no evidence excerpt. Multiple tracks and rounds are separate records.
 
-## Automated collection and review
+## Automated collection
 
-`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually on `main` from the Actions tab. Copilot searches for CFP pages and extracts deadline candidates. Valid-looking future abstract and full-paper records with an excerpt are committed directly to `data/automated-deadlines.json`, and the Pages workflow deploys them automatically. They are labeled unverified. Validation checks structure, dates and time zones; it cannot establish that the agent's source or interpretation is correct. Missing, invalid or conflicting candidates do not erase existing records, and `data/deadlines.json` remains separate. GitHub Actions must have contents write access and branch protection must allow the bot to push to `main`. The deploy workflow listens for collection completion because pushes made using `GITHUB_TOKEN` don't trigger normal push workflows. Check Actions logs for failures.
+The collector looks for both the current and next calendar-year editions (using UTC). The site displays those editions, including past deadlines; older records remain stored. Editions must include their four-digit year to appear on the site.
 
-To manually verify a deadline:
-
-1. Follow every source link and confirm edition, track, round, type, local date/time, and zone.
-2. Reject any ambiguous item; do not fill gaps from memory or another site.
-3. Manually add/update the verified record and source excerpt in `data/deadlines.json`.
-4. Run `npm test && npm run build` before merging.
+`collect-deadlines.yml` runs daily at 05:17 UTC and can also be started manually on `main` from the Actions tab. Copilot searches for CFP pages and extracts deadline candidates. Valid-looking past and future abstract and full-paper records with an excerpt are committed directly to `data/automated-deadlines.json`, and the Pages workflow deploys them automatically. Validation checks structure, dates and time zones; it cannot establish that the agent's source or interpretation is correct. Missing, invalid or conflicting candidates do not erase existing records, and `data/deadlines.json` remains separate. GitHub Actions must have contents write access and branch protection must allow the bot to push to `main`. The deploy workflow listens for collection completion because pushes made using `GITHUB_TOKEN` don't trigger normal push workflows. Check Actions logs for failures.
 
 Extraction uses GitHub Copilot CLI, including the Copilot Free allowance, not an OpenAI API key. For a personal repository, create a fine-grained GitHub personal access token with the account permission **Copilot Requests: read** and store it as the Actions secret `COPILOT_GITHUB_TOKEN`. Do not paste the token into the repository. Copilot usage consumes the token owner's allowance, including when another authorized user runs the workflow. Copilot Free has a limited monthly allowance and automatic model selection; check your GitHub billing settings and usage. If authentication fails or the allowance is exhausted, the report records the failure and verified deadlines remain unchanged. No token means extraction is skipped and reported. See [GitHub's Copilot CLI authentication guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli).
 

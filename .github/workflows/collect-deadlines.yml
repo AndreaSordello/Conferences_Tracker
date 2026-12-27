@@ -27,7 +27,7 @@ jobs:
         run: npm run collect
       - name: Install Copilot CLI
         run: npm install --global @github/copilot
-      - name: Ask Copilot for explicit, reviewable candidates
+      - name: Ask Copilot for deadline candidates
         env:
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
         run: node scripts/agent-extract.mjs
