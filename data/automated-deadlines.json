@@ -1,3 +1,82 @@
 {
-  "records": []
+  "records": [
+    {
+      "conferenceId": "conext",
+      "edition": "2027",
+      "track": "main",
+      "round": "June",
+      "deadlineType": "full-paper",
+      "deadline": "2027-06-04T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://conferences.sigcomm.org/co-next/2027/#!/cfp",
+      "sourceExcerpt": "Paper Submission: June 4, 2027",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "imc",
+      "edition": "2027",
+      "track": "main",
+      "round": "cycle-2",
+      "deadlineType": "abstract",
+      "deadline": "2027-03-31T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+      "sourceExcerpt": "register by Wednesday March 31, 2027 at 11:59PM AoE (UTC-12)",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "imc",
+      "edition": "2027",
+      "track": "main",
+      "round": "cycle-2",
+      "deadlineType": "full-paper",
+      "deadline": "2027-04-07T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+      "sourceExcerpt": "submit by Wednesday April 7, 2027 at 11:59PM AoE (UTC-12)",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "ndss",
+      "edition": "2027",
+      "track": "main conference",
+      "round": "fall",
+      "deadlineType": "full-paper",
+      "deadline": "2027-01-05T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
+      "sourceExcerpt": "Tue, 5 January 2027: Major Revision resubmission / Minor Revision decision",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "usenix-security",
+      "edition": "2027",
+      "track": "refereed-papers",
+      "round": "cycle-1",
+      "deadlineType": "full-paper",
+      "deadline": "2027-01-14T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
+      "sourceExcerpt": "Final papers due: Thursday, January 14, 2027",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "usenix-security",
+      "edition": "2027",
+      "track": "refereed-papers",
+      "round": "cycle-2",
+      "deadlineType": "abstract",
+      "deadline": "2027-01-19T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
+      "sourceExcerpt": "Mandatory registration (tentative title, authors, non-blank abstract, and topics) due: Tuesday, January 19, 2027",
+      "checkedAt": "2026-12-27",
+      "verificationStatus": "proposed"
+    }
+  ]
 }
