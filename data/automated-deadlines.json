@@ -92,6 +92,58 @@
       "verificationStatus": "proposed"
     },
     {
+      "conferenceId": "acm-ccs",
+      "edition": "ACM CCS 2027",
+      "track": "Main Track",
+      "round": "Cycle 1",
+      "deadlineType": "abstract",
+      "deadline": "2027-01-11T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+      "sourceExcerpt": "Abstract submission deadline | Jan 11, 2027. All submission deadlines are at 11:59 PM AoE (UTC-12).",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "acm-ccs",
+      "edition": "ACM CCS 2027",
+      "track": "Main Track",
+      "round": "Cycle 1",
+      "deadlineType": "full-paper",
+      "deadline": "2027-01-15T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+      "sourceExcerpt": "Full paper submission deadline | Jan 15, 2027. All submission deadlines are at 11:59 PM AoE (UTC-12).",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "acm-ccs",
+      "edition": "ACM CCS 2027",
+      "track": "Main Track",
+      "round": "Cycle 2",
+      "deadlineType": "abstract",
+      "deadline": "2027-04-12T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+      "sourceExcerpt": "Abstract submission deadline | Apr 12, 2027. All submission deadlines are at 11:59 PM AoE (UTC-12).",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "acm-ccs",
+      "edition": "ACM CCS 2027",
+      "track": "Main Track",
+      "round": "Cycle 2",
+      "deadlineType": "full-paper",
+      "deadline": "2027-04-19T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+      "sourceExcerpt": "Full paper submission deadline | Apr 19, 2027. All submission deadlines are at 11:59 PM AoE (UTC-12).",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
       "conferenceId": "conext",
       "edition": "ACM CoNEXT 2026",
       "track": "Main Track",
@@ -205,7 +257,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/co-next/2027/#!/cfp",
       "sourceExcerpt": "Paper Registration: November 27, 2026",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -231,7 +283,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/co-next/2027/#!/cfp",
       "sourceExcerpt": "Paper Registration: May 28, 2027",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -426,7 +478,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://sp2027.ieee-security.org/cfpapers.html",
       "sourceExcerpt": "Abstract registration deadline: June 4, 2026",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -452,7 +504,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://sp2027.ieee-security.org/cfpapers.html",
       "sourceExcerpt": "Abstract registration deadline: November 10, 2026",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -569,7 +621,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
       "sourceExcerpt": "register by Tuesday November 10, 2026 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -582,7 +634,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
       "sourceExcerpt": "submit by Tuesday November 17, 2026 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -595,7 +647,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
       "sourceExcerpt": "register by Wednesday March 31, 2027 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -608,7 +660,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
       "sourceExcerpt": "submit by Wednesday April 7, 2027 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -619,9 +671,9 @@
       "deadlineType": "abstract",
       "deadline": "2027-03-31T23:59",
       "timeZone": "-12:00",
-      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
-      "sourceExcerpt": "register by Wednesday March 31, 2027 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2026-12-31",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/cfp/",
+      "sourceExcerpt": "Paper registration (with abstract, including invited papers to Replicability Track) March 31, 2027",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -632,9 +684,9 @@
       "deadlineType": "full-paper",
       "deadline": "2027-04-07T23:59",
       "timeZone": "-12:00",
-      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
-      "sourceExcerpt": "submit by Wednesday April 7, 2027 at 11:59PM AoE (UTC-12)",
-      "checkedAt": "2026-12-31",
+      "officialSourceUrl": "https://conferences.sigcomm.org/imc/2027/cfp/",
+      "sourceExcerpt": "Paper submission (including invited papers to Replicability Track) April 7, 2027",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -673,7 +725,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
       "sourceExcerpt": "Wed, 19 August 2026: Paper submission deadline",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -690,6 +742,58 @@
       "verificationStatus": "proposed"
     },
     {
+      "conferenceId": "ndss",
+      "edition": "NDSS 2027",
+      "track": "Workshop on Attack Provenance, Reasoning, and Investigation for Security in the Monitored Environment (PRISM)",
+      "round": "No round specified",
+      "deadlineType": "full-paper",
+      "deadline": "2027-01-08T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-prism/",
+      "sourceExcerpt": "Paper and tutorial submission deadline: Friday, 8 January 2027",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "ndss",
+      "edition": "NDSS 2027",
+      "track": "Workshop on Binary Analysis Research (BAR)",
+      "round": "No round specified",
+      "deadlineType": "full-paper",
+      "deadline": "2027-02-02T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-bar/",
+      "sourceExcerpt": "Paper Submission Deadline: 2 February 2027 by 11:59pm Anywhere-on-earth (AoE)",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "ndss",
+      "edition": "NDSS 2027",
+      "track": "Workshop on Security and Privacy of Next-Generation Networks (FutureG)",
+      "round": "No round specified",
+      "deadlineType": "full-paper",
+      "deadline": "2027-01-08T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-futureg/",
+      "sourceExcerpt": "Paper/Poster Submission Deadline: 8 January 2027, 11:59 pm Anywhere-on-earth (AoE)",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
+      "conferenceId": "ndss",
+      "edition": "NDSS 2027",
+      "track": "Workshop on Security Testing and Assurance for LLMs and Agents (STALA)",
+      "round": "No round specified",
+      "deadlineType": "full-paper",
+      "deadline": "2026-12-11T23:59",
+      "timeZone": "-12:00",
+      "officialSourceUrl": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/",
+      "sourceExcerpt": "Paper Submission Deadline: 11 December 2026",
+      "checkedAt": "2027-01-02",
+      "verificationStatus": "proposed"
+    },
+    {
       "conferenceId": "nsdi",
       "edition": "NSDI '26",
       "track": "Main Track",
@@ -1115,7 +1219,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, September 10, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1128,7 +1232,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, September 17, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1141,7 +1245,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, April 16, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1154,7 +1258,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, April 23, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1167,7 +1271,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, September 10, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1180,7 +1284,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, September 17, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1193,7 +1297,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, April 16, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1206,7 +1310,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, April 23, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1219,7 +1323,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, September 10, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1232,7 +1336,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, September 17, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1245,7 +1349,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Paper titles and abstracts due: Thursday, April 16, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1258,7 +1362,7 @@
       "timeZone": "-04:00",
       "officialSourceUrl": "https://www.usenix.org/conference/nsdi27/call-for-papers",
       "sourceExcerpt": "Full paper submissions due: Thursday, April 23, 2026, 11:59 pm US EDT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1453,7 +1557,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
       "sourceExcerpt": "You must submit your paper by February 2, 2027 AoE.",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1505,7 +1609,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
       "sourceExcerpt": "You must submit your paper by February 2, 2027 AoE.",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1674,7 +1778,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
       "sourceExcerpt": "Mandatory registration (fixed title, fixed authors, tentative non-blank abstract, and fixed topics) due: Tuesday, August 18, 2026",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1687,7 +1791,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
       "sourceExcerpt": "Paper submissions due: Tuesday, August 25, 2026",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1700,7 +1804,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
       "sourceExcerpt": "Mandatory registration (tentative title, authors, non-blank abstract, and topics) due: Tuesday, January 19, 2027",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     },
     {
@@ -1713,7 +1817,7 @@
       "timeZone": "-12:00",
       "officialSourceUrl": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
       "sourceExcerpt": "Paper submissions due: Tuesday, January 26, 2027",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "verificationStatus": "proposed"
     }
   ]
